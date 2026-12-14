@@ -1,0 +1,14 @@
+bin/
+dist/
+obj/
+.vs/
+*.exe
+*.pdb
+*.user
+*.zip
+*.xml
+*.kdbx
+*.pskc
+*.pem
+*.pfx
+.env*
